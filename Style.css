@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    --bg: #f3f6fb;
+    --card: #ffffff;
+    --text: #0f172a;
+    --primary: #2563eb;
+    --danger: #e11d48;
+    --neutral: #e5e7eb;
+}
+
+/* Dark Theme */
+body.dark {
+    --bg: #0b1220;
+    --card: #111827;
+    --text: #f1f5f9;
+    --primary: #3b82f6;
+    --danger: #fb7185;
+    --neutral: #1f2937;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    transition: background 0.3s ease;
+}
+
+/* Card */
+.container {
+    position: relative;
+    background: var(--card);
+    padding: 50px 65px;
+    border-radius: 16px;
+    width: 490px;
+    text-align: center;
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.08),
+        0 4px 10px rgba(0,0,0,0.04);
+    transition: 0.3s ease;
+}
+
+/* Toggle Button */
+#themeToggle {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0,0,0,0.05);
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.25s ease;
+}
+
+#themeToggle:hover {
+    transform: scale(1.1);
+}
+
+body.dark #themeToggle {
+    background: rgba(255,255,255,0.08);
+}
+
+/* Heading */
+.heading-1 {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Timer */
+.para {
+    font-size: 52px;
+    font-weight: 300;
+    color: var(--text);
+    letter-spacing: 6px;
+    margin-bottom: 50px;
+}
+
+/* Buttons */
+.btn-container {
+    display: flex;
+    gap: 14px;
+}
+
+.button {
+    flex: 1;
+    padding: 13px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+/* Button Colors */
+.button[name="start"] {
+    background: var(--primary);
+    color: white;
+}
+
+.button[name="stop"] {
+    background: var(--danger);
+    color: white;
+}
+
+.button[name="reset"] {
+    background: var(--neutral);
+    color: var(--text);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button:active {
+    transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+        padding: 35px 25px;
+    }
+
+    .para {
+        font-size: 38px;
+        letter-spacing: 4px;
+    }
+
+    .btn-container {
+        flex-direction: column;
+    }
+}
