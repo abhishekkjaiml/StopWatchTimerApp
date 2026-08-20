@@ -1,19 +1,50 @@
 # ⏱️ Stopwatch Timer App
 
-> A simple and responsive Stopwatch Timer application built using **HTML**, **CSS**, and **JavaScript** with accurate time tracking and Dark/Light mode support.
+> A simple, responsive, and lightweight Stopwatch Timer application built using **HTML**, **CSS**, and **JavaScript** with accurate time tracking and Dark/Light mode support.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Responsive-Design-4CAF50?style=for-the-badge" alt="Responsive Design" />
+</p>
 
 ---
 
-# 📖 Overview
+## 🌐 Live Demo
 
-The Stopwatch Timer App is a lightweight web application that allows users to accurately track elapsed time. It features a clean and intuitive interface with essential stopwatch controls, making it ideal for learning JavaScript timers, DOM manipulation, and event handling.
+<p align="center">
+  <a href="https://your-live-demo-link.com">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
+
+🔗 **Live Demo:** https://your-live-demo-link.com
 
 ---
 
-# ✨ Features
+## 📸 Preview
+
+<p align="center">
+  <img src="./assets/preview.png" alt="Stopwatch Timer App Preview" width="800" />
+</p>
+
+---
+
+## 📖 Overview
+
+The **Stopwatch Timer App** is a lightweight web application designed to accurately track elapsed time through a simple and intuitive interface.
+
+The application provides essential stopwatch controls such as **Start, Pause, and Reset**, along with a **Dark/Light mode** for a better user experience.
+
+This project focuses on strengthening core JavaScript concepts including **DOM manipulation, event handling, timer functions, dynamic UI updates, and theme switching**.
+
+---
+
+## ✨ Features
 
 - ⏱️ Start Stopwatch
-- ⏸️ Stop/Pause Stopwatch
+- ⏸️ Pause / Stop Stopwatch
 - 🔄 Reset Timer
 - 🌙 Dark Mode
 - ☀️ Light Mode
@@ -21,137 +52,44 @@ The Stopwatch Timer App is a lightweight web application that allows users to ac
 - 📱 Fully Responsive Design
 - 🎨 Clean & Modern User Interface
 - 🚀 Built with Vanilla JavaScript
+- 🔄 Dynamic Timer Updates
+- 🖥️ Works across modern browsers
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+| Technology | Usage |
+|---|---|
+| **HTML5** | Application Structure |
+| **CSS3** | Styling & Responsive Design |
+| **JavaScript ES6+** | Application Logic |
 
 ### Concepts Used
 
 - DOM Manipulation
 - Event Handling
-- Functions
+- JavaScript Functions
 - `setInterval()`
 - `clearInterval()`
+- Conditional Logic
+- Dynamic UI Updates
 - Theme Switching
-- Conditional Rendering
+- Responsive Web Design
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 StopWatchTimerApp/
+│
+├── assets/
+│   └── preview.png
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-```
-
----
-
-# 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/abhishekkjaiml/StopWatchTimerApp.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd StopWatchTimerApp
-```
-
-### 3. Run the Project
-
-Simply open **index.html** in your browser.
-
-Or use **Live Server** in VS Code for a better development experience.
-
----
-
-# 📸 Screenshots
-
-> Add screenshots of your application here.
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| Screenshot | Screenshot |
-
----
-
-# 🎥 Demo
-
-Add a demo GIF or video here.
-
-Example:
-
-```text
-https://your-demo-link.com
-```
-
----
-
-# 🌐 Live Demo
-
-```text
-https://your-live-demo-link.com
-```
-
----
-
-# 🎯 Learning Outcomes
-
-This project demonstrates:
-
-- JavaScript Fundamentals
-- DOM Manipulation
-- Event Handling
-- Timer Functions
-- Dynamic UI Updates
-- Theme Toggle Implementation
-- Responsive Web Design
-- Code Organization
-
----
-
-# 🔮 Future Improvements
-
-- 📝 Lap Time Feature
-- ⌨️ Keyboard Shortcuts
-- 🔔 Sound Notifications
-- 💾 Save Timer State with Local Storage
-- 🎨 Multiple Theme Options
-- ⚙️ Custom Timer Format
-- 📊 Milliseconds Support
-
----
-
-# 👨‍💻 Author
-
-**Abhishek Kumar**
-
-Full Stack Web & Mobile Developer
-
-GitHub: https://github.com/abhishekkjaiml
-
-LinkedIn: https://www.linkedin.com/in/abhishek-kumar-jaiswar-35632b2b7/
-
-Portfolio: https://your-portfolio.com
-
----
-
-# ⭐ Support
-
-If you found this project useful, consider giving it a **Star ⭐** on GitHub.
-
-Happy Coding! 🚀
